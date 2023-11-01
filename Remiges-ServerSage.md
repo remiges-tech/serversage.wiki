@@ -6,7 +6,7 @@ Prometheus is already a proven and mature open source framework for observabilit
 
 The first contribution of ServerSage is to provide a prescriptive standard and libraries to allow business application designers to get the benefit of Prometheus. Java or Go programmers writing web service calls can include observability metrics into their application from Day 1, not retroactively after problems need to be diagnosed. ServerSage encourages programmers to include instrumentation into business logic code from the design stage itself, and this changes how programmers view their applications. Latency, frequency, even business metrics like value or price volatility of various business attributes can be exported in real time to ServerSage, and this allows extraction of unprecedented levels of insight about both the application behaviour and business behaviour. Business directors can see real-time graphs of the sale of long-sleeve shirts per minute, without using conventional BI tools or data warehouses. And system managers can see the drift in the latency of a critical report-generation stored procedure over the last few months.
 
-ServerSage also includes an extended set of channels to send out alerts and notifications, and a more sophisticated set of alert mechanisms. ServerSage also extends the foundation for a more application-specific report display GUI.
+ServerSage also includes an extended set of channels to send out alerts and notifications, and a more sophisticated set of alert mechanisms, and extends the foundation to deliver a more application-specific report display GUI.
 
 Remiges also offers infrastructure and application monitoring as productised services, from a shared operations centre, for infrastructure and applications, using ServerSage.
 
