@@ -1,6 +1,6 @@
 Remiges ServerSage is an extension of the proven open source application, Prometheus, which implements an observability framework for your systems. Remiges ServerSage extends Prometheus, enables the observability to extend to application health metrics, and offers extended alerts and notifications.
 
-## Why is ServerSage needed
+## Where ServerSage fits in
 
 Prometheus is already a proven and mature open source framework for observability and monitoring. However, there is a cultural divide between the community which uses observability systems to monitor the health of systems, and the business application development community. The former community is usually focused on servers, networks, and other infrastructure components, and the latter is unaware about extending frameworks like Prometheus to gather insights about business applications.
 
